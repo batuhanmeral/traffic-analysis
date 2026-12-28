@@ -1,0 +1,18 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+!.env.example
+
+# Downloaded video and model weights
+data/
+models/
+*.mp4
+*.pt
+
+# Generated results
+output/

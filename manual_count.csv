@@ -1,0 +1,9 @@
+type,direction,manual_count
+car,away,
+car,incoming,
+motorcycle,away,
+motorcycle,incoming,
+bus,away,
+bus,incoming,
+truck,away,
+truck,incoming,

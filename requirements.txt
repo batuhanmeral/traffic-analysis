@@ -1,0 +1,13 @@
+# Detection and tracking (torch is pinned because ultralytics only sets a minimum)
+torch==2.16.0
+ultralytics==8.4.251
+lap==0.5.14
+# Line counting, drawing and the sample video
+supervision==0.34.1
+opencv-python==5.1.0.95
+numpy==2.5.5
+# Config and charts
+PyYAML==6.0.5
+matplotlib==3.11.2
+# Tests
+pytest==9.2.0

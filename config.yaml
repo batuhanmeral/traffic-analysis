@@ -1,0 +1,27 @@
+# Input and output
+video: data/vehicles.mp4        # downloaded automatically if missing
+model: models/yolo26n.pt        # downloaded automatically if missing
+output_dir: output
+output_width: 1920              # width of the annotated video in pixels
+
+# Detection and tracking
+device: auto                    # auto = GPU if available, otherwise CPU
+image_size: 960                 # YOLO input size
+confidence: 0.1                 # low on purpose: ByteTrack also uses weak detections
+tracker: bytetrack.yaml
+classes: [car, motorcycle, bus, truck]
+
+# Counting line in pixels of the original 3840x2160 video.
+# Chosen from a video frame: it crosses both carriageways where vehicles are
+# large and do not hide each other.
+line:
+  start: [360, 1344]
+  end: [3700, 1344]
+  min_frames: 2                 # frames a vehicle must stay on the new side
+# Names for the two LineZone directions (in = upwards in the image).
+directions:
+  in: away
+  out: incoming
+
+# Charts
+chart_interval_seconds: 10
